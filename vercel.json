@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/internal/keep-alive",
+      "schedule": "0 6 * * *"
+    },
+    {
+      "path": "/api/internal/meta-health",
+      "schedule": "0 5 * * *"
+    },
+    {
+      "path": "/api/internal/meta-weekly",
+      "schedule": "0 6 * * 1"
+    }
+  ]
+}
